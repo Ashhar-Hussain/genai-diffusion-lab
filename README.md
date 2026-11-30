@@ -1,5 +1,7 @@
 # Diffusion lab: flow matching vs DDPM, the cost of LoRA, and DreamBooth-LoRA on Stable Diffusion
 
+<p><img src="assets/cover-flow-matching.png" width="49%" alt="Notebook 1 overview: DDPM and flow-matching samples and results"> <img src="assets/cover-dreambooth.png" width="49%" alt="Notebook 2 overview: DreamBooth-LoRA training photos, generated images and fidelity trade-off"></p>
+
 [![Open notebook 1 in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Ashhar-Hussain/genai-diffusion-lab/blob/main/01_flow_matching_vs_ddpm_lora.ipynb) notebook 1 · [![Open notebook 2 in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Ashhar-Hussain/genai-diffusion-lab/blob/main/02_sd15_dreambooth_lora_t4.ipynb) notebook 2
 ![PyTorch](https://img.shields.io/badge/PyTorch-2-EE4C2C) ![diffusers](https://img.shields.io/badge/diffusers-0.4x-FF9D00) ![peft](https://img.shields.io/badge/peft-LoRA-6E40C9) ![GPU](https://img.shields.io/badge/runs%20on-free%20Colab%20T4-F9AB00) ![License: MIT](https://img.shields.io/badge/License-MIT-green)
 
